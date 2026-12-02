@@ -6,17 +6,15 @@
 
   <br /><br />
 
-  <!-- Animated Name Header -->
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=36&duration=3500&pause=1500&color=38BDF8&center=true&vCenter=true&repeat=true&width=800&height=65&lines=NIDHISH+VAISHNAV;A.K.A.+%40NIDHEX"
-    alt="Nidhish Vaishnav"
-  />
+  <!-- Classy Static Name Header -->
+  <h1>Nidhish Vaishnav</h1>
+  <p>
+    <code>@Nidhex</code> &nbsp;•&nbsp; Computer Science &amp; Engineering <code>'29</code> &nbsp;•&nbsp; Java &amp; Backend Developer
+  </p>
 
-  <br />
-
-  <!-- Animated Subtitle -->
+  <!-- Refined Typing Subtitle -->
   <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=900&color=A5B4FC&center=true&vCenter=true&repeat=true&width=800&height=42&lines=Your+friendly+neighborhood+developer+%F0%9F%95%B8%EF%B8%8F;CSE+'29+%7C+Java%2C+DSA+%26+Backend+Engineering+%E2%98%95;Building%2C+breaking+%26+rebuilding+cool+things+%F0%9F%9A%80"
+    src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=500&size=18&duration=3200&pause=2200&color=CBD5E1&center=true&vCenter=true&repeat=true&width=760&height=36&lines=Your+friendly+neighborhood+developer.;Crafting+clean+backends+with+Java%2C+Node.js+%26+DSA.;Learn+%E2%86%92+Build+%E2%86%92+Debug+%E2%86%92+Repeat."
     alt="Developer Tagline"
   />
 
