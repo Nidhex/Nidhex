@@ -1,32 +1,65 @@
 <a id="top"></a>
 
-<!-- ==================== HERO BANNER ==================== -->
+<!-- ==================== HERO SECTION ==================== -->
 <div align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Neon Divider" />
+
+  <br /><br />
+
+  <!-- Animated Name Header -->
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=230&section=header&text=Nidhish%20Vaishnav&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CSE%20'29%20%E2%80%A2%20Java%20%26%20Backend%20Developer%20%E2%80%A2%20%40Nidhex&descAlignY=60&descSize=17&descColor=a5b4fc"
-    width="100%"
-    alt="Nidhish Vaishnav Banner"
+    src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=36&duration=3500&pause=1500&color=38BDF8&center=true&vCenter=true&repeat=true&width=800&height=65&lines=NIDHISH+VAISHNAV;A.K.A.+%40NIDHEX"
+    alt="Nidhish Vaishnav"
   />
 
   <br />
 
+  <!-- Animated Subtitle -->
   <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&repeat=true&width=680&lines=Your+friendly+neighborhood+developer+%F0%9F%95%B8%EF%B8%8F;CSE+'29+%7C+Java%2C+DSA+%26+Backend+Engineering+%E2%98%95;Learn+%E2%86%92+Build+%E2%86%92+Debug+%E2%86%92+Repeat+%F0%9F%94%81;Building%2C+breaking+%26+rebuilding+cool+things+%F0%9F%9A%80"
-    alt="Typing SVG"
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=900&color=A5B4FC&center=true&vCenter=true&repeat=true&width=800&height=42&lines=Your+friendly+neighborhood+developer+%F0%9F%95%B8%EF%B8%8F;CSE+'29+%7C+Java%2C+DSA+%26+Backend+Engineering+%E2%98%95;Building%2C+breaking+%26+rebuilding+cool+things+%F0%9F%9A%80"
+    alt="Developer Tagline"
   />
 
-  <br /><br />
+  <br />
 
-  <!-- Profile Status Badges -->
+  <!-- Live Status HUD Badges -->
+  <img src="https://img.shields.io/badge/SYSTEM-ONLINE-10b981?style=for-the-badge&logo=statuspage&logoColor=white" alt="System Online" />
   <img src="https://komarev.com/ghpvc/?username=Nidhex&label=PROFILE+VIEWS&color=6366f1&style=for-the-badge" alt="Profile Views" />
   <img src="https://img.shields.io/github/followers/Nidhex?label=Followers&style=for-the-badge&color=0ea5e9&logo=github" alt="GitHub Followers" />
   <img src="https://img.shields.io/badge/Focus-Java_%E2%80%A2_DSA_%E2%80%A2_Backend-8b5cf6?style=for-the-badge" alt="Current Focus" />
-  <img src="https://img.shields.io/badge/Status-Open_to_Collaborate-10b981?style=for-the-badge" alt="Open to Collaborate" />
+  <img src="https://img.shields.io/badge/Status-Open_to_Collaborate-f59e0b?style=for-the-badge" alt="Open to Collaborate" />
+
+  <br /><br />
+
+  <!-- Engineering Loop Pipeline -->
+  <img src="https://img.shields.io/badge/01-LEARN-0ea5e9?style=for-the-badge" alt="Learn" />
+  &nbsp;➔&nbsp;
+  <img src="https://img.shields.io/badge/02-BUILD-6366f1?style=for-the-badge" alt="Build" />
+  &nbsp;➔&nbsp;
+  <img src="https://img.shields.io/badge/03-DEBUG-a855f7?style=for-the-badge" alt="Debug" />
+  &nbsp;➔&nbsp;
+  <img src="https://img.shields.io/badge/04-REPEAT-10b981?style=for-the-badge" alt="Repeat" />
 </div>
 
 <br />
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Divider" />
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Neon Divider" />
+
+<br />
+
+<!-- ==================== WHOAMI (JAVA SPEC) ==================== -->
+<h2 align="left">⚡ <code>Nidhex.java</code> — At a Glance</h2>
+
+```java
+public class Nidhex {
+    String name     = "Nidhish Vaishnav";
+    String degree   = "B.Tech CSE '29";
+    String[] focus  = {"Java", "Data Structures & Algorithms", "Backend Development"};
+    String[] stack  = {"C++", "JavaScript", "Node.js", "Express", "React", "MySQL", "MongoDB", "Azure"};
+    String mindset  = "Build -> Break -> Debug -> Rebuild";
+    boolean openToCollab = true;
+}
+```
 
 <br />
 
@@ -38,11 +71,11 @@
     <td width="62%" valign="middle">
       <p align="left">
         🎓 <b>Computer Science &amp; Engineering Student</b> — <code>CSE '29</code><br /><br />
-        ☕ <b>Currently Mastering:</b> <code>Java</code>, <code>Data Structures &amp; Algorithms</code>, and <code>Backend Development</code><br /><br />
-        💻 <b>What I Do:</b> Exploring code, solving algorithmic problems, and shipping full-stack &amp; backend projects<br /><br />
+        ☕ <b>Currently Mastering:</b> <code>Java</code>, <code>DSA</code>, and <code>Backend Architecture</code><br /><br />
+        💻 <b>What I Do:</b> Exploring code, solving algorithmic challenges, and shipping web &amp; backend projects<br /><br />
         🚀 <b>Engineering Mindset:</b> Learning by <i>building, breaking, debugging, and rebuilding</i> from first principles<br /><br />
         🔁 <b>Daily Loop:</b> <kbd>Learn</kbd> → <kbd>Build</kbd> → <kbd>Debug</kbd> → <kbd>Repeat</kbd><br /><br />
-        🤝 <b>Looking to Collaborate On:</b> Open-source backend tools, Java/Node.js APIs, and hackathon builds
+        🤝 <b>Open To:</b> Open-source backend tools, Java/Node.js APIs, and hackathon builds
       </p>
     </td>
     <td width="38%" align="center" valign="middle">
@@ -56,6 +89,30 @@
     </td>
   </tr>
 </table>
+
+<br />
+
+<!-- Current Focus Pillars -->
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="33%" valign="top">
+        <h3>☕ Java &amp; DSA</h3>
+        <sub>Strengthening core problem-solving, OOP design, and algorithmic efficiency.</sub>
+      </td>
+      <td align="center" width="33%" valign="top">
+        <h3>⚙️ Backend &amp; APIs</h3>
+        <sub>Building scalable REST services with Node.js, Express, MySQL &amp; MongoDB.</sub>
+      </td>
+      <td align="center" width="33%" valign="top">
+        <h3>🔐 Cloud &amp; Security</h3>
+        <sub>Exploring Microsoft Azure fundamentals, auth flows, and resilient systems.</sub>
+      </td>
+    </tr>
+  </table>
+</div>
+
+<br />
 
 <div align="center">
   <details>
@@ -73,7 +130,7 @@
 
 <br />
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Divider" />
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Neon Divider" />
 
 <br />
 
@@ -127,7 +184,7 @@
 
 <br />
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Divider" />
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Neon Divider" />
 
 <br />
 
@@ -157,15 +214,6 @@
 
   <br /><br />
 
-  <!-- Contribution Activity Graph -->
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Nidhex&theme=dracula&hide_border=true&area=true"
-    width="95%"
-    alt="Nidhex Activity Graph"
-  />
-
-  <br /><br />
-
   <!-- Pac-Man Contribution Graph (Theme-aware) -->
   <picture>
     <source
@@ -185,24 +233,20 @@
 
 <br />
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Divider" />
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Neon Divider" />
 
 <br />
 
 <!-- ==================== DEVELOPER THOUGHTS ==================== -->
-<div align="center">
-  <h2>💭 Developer Thoughts</h2>
-  <p><sub><i>A little inspiration from the world of code.</i></sub></p>
-  <img
-    src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dracula"
-    alt="Random Developer Quote"
-    width="720"
-  />
-</div>
+<h2 align="left">💭 Developer Thoughts</h2>
+
+> *"Talk is cheap. Show me the code."* — **Linus Torvalds**
+>
+> *"Learn → Build → Debug → Repeat."* — **Nidhish Vaishnav (`@Nidhex`)**
 
 <br />
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Divider" />
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Neon Divider" />
 
 <br />
 
@@ -233,10 +277,7 @@
 
 <!-- ==================== FOOTER ==================== -->
 <div align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=110&section=footer"
-    width="100%"
-    alt="Footer Wave"
-  />
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Neon Divider" />
+  <br /><br />
   <sub>⚡ Crafted with ☕ &amp; 💻 by <b>Nidhish Vaishnav</b> (<a href="https://github.com/Nidhex">@Nidhex</a>) • <a href="#top">Back to Top ↑</a></sub>
 </div>
