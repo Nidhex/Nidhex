@@ -1,136 +1,242 @@
+<a id="top"></a>
+
+<!-- ==================== HERO BANNER ==================== -->
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212747107-5b654ba5-31c6-4366-b42b-51b822e9bc52.gif" width="300" alt="dancing gif" />
-  <br><br>
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=3000&pause=0&color=FFFFFF&center=true&vCenter=true&repeat=true&width=600&lines=Your+friendly+neighborhood+developer" alt="Your friendly neighborhood developer" />
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=230&section=header&text=Nidhish%20Vaishnav&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CSE%20'29%20%E2%80%A2%20Java%20%26%20Backend%20Developer%20%E2%80%A2%20%40Nidhex&descAlignY=60&descSize=17&descColor=a5b4fc"
+    width="100%"
+    alt="Nidhish Vaishnav Banner"
+  />
+
+  <br />
+
+  <img
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&repeat=true&width=680&lines=Your+friendly+neighborhood+developer+%F0%9F%95%B8%EF%B8%8F;CSE+'29+%7C+Java%2C+DSA+%26+Backend+Engineering+%E2%98%95;Learn+%E2%86%92+Build+%E2%86%92+Debug+%E2%86%92+Repeat+%F0%9F%94%81;Building%2C+breaking+%26+rebuilding+cool+things+%F0%9F%9A%80"
+    alt="Typing SVG"
+  />
+
+  <br /><br />
+
+  <!-- Profile Status Badges -->
+  <img src="https://komarev.com/ghpvc/?username=Nidhex&label=PROFILE+VIEWS&color=6366f1&style=for-the-badge" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/Nidhex?label=Followers&style=for-the-badge&color=0ea5e9&logo=github" alt="GitHub Followers" />
+  <img src="https://img.shields.io/badge/Focus-Java_%E2%80%A2_DSA_%E2%80%A2_Backend-8b5cf6?style=for-the-badge" alt="Current Focus" />
+  <img src="https://img.shields.io/badge/Status-Open_to_Collaborate-10b981?style=for-the-badge" alt="Open to Collaborate" />
 </div>
 
-###
+<br />
 
-<p data-importer="text" align="left"></p>
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Divider" />
 
-###
+<br />
 
-<h2 data-importer="text" align="left">## 👨‍💻 About Me</h2>
-
-###
+<!-- ==================== ABOUT ME ==================== -->
+<h2 align="left">👨‍💻 About Me</h2>
 
 <table>
   <tr>
-    <td width="60%" valign="middle">
-      <p data-importer="text" align="left">🎓 Computer Science Student | CSE '29<br><br>☕ Currently learning **Java, DSA & Backend Development**<br><br>💻 Exploring code, solving problems & building things<br><br>🚀 Learning by **building, breaking, debugging, and rebuilding**<br><br>🌱 Currently in the loop:<br><br>**Learn → Build → Debug → Repeat**</p>
+    <td width="62%" valign="middle">
+      <p align="left">
+        🎓 <b>Computer Science &amp; Engineering Student</b> — <code>CSE '29</code><br /><br />
+        ☕ <b>Currently Mastering:</b> <code>Java</code>, <code>Data Structures &amp; Algorithms</code>, and <code>Backend Development</code><br /><br />
+        💻 <b>What I Do:</b> Exploring code, solving algorithmic problems, and shipping full-stack &amp; backend projects<br /><br />
+        🚀 <b>Engineering Mindset:</b> Learning by <i>building, breaking, debugging, and rebuilding</i> from first principles<br /><br />
+        🔁 <b>Daily Loop:</b> <kbd>Learn</kbd> → <kbd>Build</kbd> → <kbd>Debug</kbd> → <kbd>Repeat</kbd><br /><br />
+        🤝 <b>Looking to Collaborate On:</b> Open-source backend tools, Java/Node.js APIs, and hackathon builds
+      </p>
     </td>
-    <td width="40%" align="center" valign="middle">
-      <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="320" alt="coding gif" />
+    <td width="38%" align="center" valign="middle">
+      <img
+        src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif"
+        width="300"
+        alt="Developer Coding"
+      />
+      <br />
+      <sub><i>"First, solve the problem. Then, write the code."</i></sub>
     </td>
   </tr>
 </table>
 
-###
+<div align="center">
+  <details>
+    <summary><b>🕺 Click for a Developer Vibe Check</b></summary>
+    <br />
+    <img
+      src="https://user-images.githubusercontent.com/74038190/212747107-5b654ba5-31c6-4366-b42b-51b822e9bc52.gif"
+      width="240"
+      alt="Dancing Vibe GIF"
+    />
+    <br />
+    <sub><i>When the code finally compiles with 0 errors and 0 warnings.</i></sub>
+  </details>
+</div>
 
+<br />
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Divider" />
+
+<br />
+
+<!-- ==================== TECH ARSENAL ==================== -->
+<h2 align="left">⚔️ Tech Arsenal</h2>
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="33%" valign="top">
+        <h3>💻 Languages</h3>
+        <img src="https://skillicons.dev/icons?i=java,cpp,js&theme=dark" alt="Java, C++, JavaScript" />
+        <br />
+        <sub>Java • C++ • JavaScript</sub>
+      </td>
+      <td align="center" width="33%" valign="top">
+        <h3>🌐 Frontend</h3>
+        <img src="https://skillicons.dev/icons?i=html,css,react&theme=dark" alt="HTML5, CSS3, React" />
+        <br />
+        <sub>HTML5 • CSS3 • React</sub>
+      </td>
+      <td align="center" width="33%" valign="top">
+        <h3>⚙️ Backend</h3>
+        <img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="Node.js, Express" />
+        <br />
+        <sub>Node.js • Express.js</sub>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" width="33%" valign="top">
+        <h3>🔐 Cloud &amp; Security</h3>
+        <img src="https://skillicons.dev/icons?i=azure&theme=dark" alt="Microsoft Azure" />
+        <br />
+        <sub>Microsoft Azure</sub>
+      </td>
+      <td align="center" width="33%" valign="top">
+        <h3>🗄️ Databases</h3>
+        <img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark" alt="MySQL, MongoDB" />
+        <br />
+        <sub>MySQL • MongoDB</sub>
+      </td>
+      <td align="center" width="33%" valign="top">
+        <h3>🛠️ Tools &amp; IDEs</h3>
+        <img src="https://skillicons.dev/icons?i=vscode,idea,git,github,npm&theme=dark" alt="VS Code, IntelliJ, Git, GitHub, npm" />
+        <br />
+        <sub>VS Code • IntelliJ • Git • GitHub • npm</sub>
+      </td>
+    </tr>
+  </table>
+</div>
+
+<br />
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Divider" />
+
+<br />
+
+<!-- ==================== GITHUB ANALYTICS ==================== -->
+<h2 align="left">📈 The Numbers &amp; Activity</h2>
+
+<div align="center">
+  <!-- GitHub Stats & Top Languages (Auto-updated via GitHub Actions) -->
+  <img
+    src="https://raw.githubusercontent.com/Nidhex/Nidhex/stats-output/stats.svg?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1"
+    height="175"
+    alt="Nidhex GitHub Stats"
+  />
+  <img
+    src="https://raw.githubusercontent.com/Nidhex/Nidhex/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2"
+    height="175"
+    alt="Nidhex Top Languages"
+  />
+
+  <br /><br />
+
+  <!-- Streak Stats -->
+  <img
+    src="https://streak-stats.demolab.com?user=Nidhex&theme=dracula&hide_border=false&border=44475a"
+    alt="Nidhex GitHub Streak"
+  />
+
+  <br /><br />
+
+  <!-- Contribution Activity Graph -->
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=Nidhex&theme=dracula&hide_border=true&area=true"
+    width="95%"
+    alt="Nidhex Activity Graph"
+  />
+
+  <br /><br />
+
+  <!-- Pac-Man Contribution Graph (Theme-aware) -->
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/Nidhex/Nidhex/pacman-output/pacman-contribution-graph-dark.svg?game=pacman"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/Nidhex/Nidhex/pacman-output/pacman-contribution-graph.svg?game=pacman"
+    />
+    <img
+      alt="Pacman Contribution Graph"
+      src="https://raw.githubusercontent.com/Nidhex/Nidhex/pacman-output/pacman-contribution-graph.svg?game=pacman"
+    />
+  </picture>
+</div>
+
+<br />
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Divider" />
+
+<br />
+
+<!-- ==================== DEVELOPER THOUGHTS ==================== -->
 <div align="center">
   <h2>💭 Developer Thoughts</h2>
   <p><sub><i>A little inspiration from the world of code.</i></sub></p>
-  <br/>
   <img
-    src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark"
+    src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dracula"
     alt="Random Developer Quote"
     width="720"
   />
-  <br/>
 </div>
 
-###
+<br />
 
-<h2 data-importer="text" align="left">⚔️ Tech Arsenal</h2>
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Divider" />
 
-###
+<br />
 
-<table data-importer="techs" align="center">
-  <tbody>
-    <tr>
-      <td align="center" valign="top" style="padding: 10px;">
-        <h3>💻 Languages</h3>
-        <div style="white-space: nowrap;">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo" />
-        </div>
-      </td>
-      <td align="center" valign="top" style="padding: 10px;">
-        <h3>🌐 Frontend</h3>
-        <div style="white-space: nowrap;">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo" />
-        </div>
-      </td>
-      <td align="center" valign="top" style="padding: 10px;">
-        <h3>⚙️ Backend</h3>
-        <div style="white-space: nowrap;">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="40" alt="express logo" />
-        </div>
-      </td>
-    </tr>
-    <tr>
-      <td align="center" valign="top" style="padding: 10px;">
-        <h3>🔐 Security</h3>
-        <div style="white-space: nowrap;">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="40" alt="azure logo" />
-        </div>
-      </td>
-      <td align="center" valign="top" style="padding: 10px;">
-        <h3>🗄️ Databases</h3>
-        <div style="white-space: nowrap;">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="mongodb logo" />
-        </div>
-      </td>
-      <td align="center" valign="top" style="padding: 10px;">
-        <h3>🛠️ Tools</h3>
-        <div style="white-space: nowrap;">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" height="40" alt="intellij logo" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="github logo" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" height="40" alt="npm logo" />
-        </div>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-###
-
-<h2 data-importer="text" align="left">🚀 Let's Connect & Collaborate</h2>
-
-###
-
+<!-- ==================== CONNECT & COLLABORATE ==================== -->
 <div align="center">
+  <h2>🚀 Let's Connect &amp; Collaborate</h2>
+  <p><sub>Always open to interesting conversations, backend projects, and developer communities.</sub></p>
+  <br />
+
   <a href="https://www.linkedin.com/in/nidhish-vaishnav-0aa288386/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo" />
-  </a>
-  <a href="https://www.instagram.com/nidhish_vshn07?igsi=MWptdnlybmxjZXdpaQ==" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="52" height="40" alt="instagram logo" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://x.com/nidhex" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/twitter/default.svg" width="52" height="40" alt="twitter logo" />
+    <img src="https://img.shields.io/badge/X_(@nidhex)-000000?style=for-the-badge&logo=x&logoColor=white" alt="X / Twitter" />
   </a>
-  <a href="nidsvaishnav10@gmail.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="gmail logo" />
+  <a href="https://www.instagram.com/nidhish_vshn07?igsi=MWptdnlybmxjZXdpaQ==" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
-  <a href="t.me/Nidsss1003" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/telegram/default.svg" width="52" height="40" alt="telegram logo" />
+  <a href="https://t.me/Nidsss1003" target="_blank">
+    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
+  </a>
+  <a href="mailto:nidsvaishnav10@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
 </div>
 
-###
+<br />
 
-<h2 data-importer="text" align="left">📈 The Numbers</h2>
-
-###
-
-<picture data-importer="pacman">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nidhex/Nidhex/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Nidhex/Nidhex/pacman-output/pacman-contribution-graph.svg?game=pacman">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Nidhex/Nidhex/pacman-output/pacman-contribution-graph.svg?game=pacman">
-</picture>
-
-###
-
-<div data-importer="stats" align="center">
-  <img src="https://raw.githubusercontent.com/Nidhex/Nidhex/stats-output/stats.svg?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-  <img src="https://raw.githubusercontent.com/Nidhex/Nidhex/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
+<!-- ==================== FOOTER ==================== -->
+<div align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=110&section=footer"
+    width="100%"
+    alt="Footer Wave"
+  />
+  <sub>⚡ Crafted with ☕ &amp; 💻 by <b>Nidhish Vaishnav</b> (<a href="https://github.com/Nidhex">@Nidhex</a>) • <a href="#top">Back to Top ↑</a></sub>
 </div>
-
-###
