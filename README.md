@@ -10,9 +10,9 @@
 
   <br /><br />
 
-  <!-- Classy Animated Name Header (Syne Display Font) -->
+  <!-- Classy Animated Name Header (Syne Display Font, full width headroom to prevent clipping) -->
   <img
-    src="https://readme-typing-svg.demolab.com?font=Syne&weight=800&size=44&duration=2800&pause=2400&color=F0F6FC&center=true&vCenter=true&repeat=true&width=820&height=70&lines=Hey%2C+I'm+Nidhish+Vaishnav.;Nidhish+Vaishnav+%E2%80%A2+%40Nidhex"
+    src="https://readme-typing-svg.demolab.com?font=Syne&weight=800&size=34&duration=2800&pause=2400&color=F0F6FC&center=true&vCenter=true&repeat=true&width=1050&height=65&lines=Hey%2C+I'm+Nidhish+Vaishnav.;Nidhish+Vaishnav+%E2%80%A2+%40Nidhex"
     alt="Hey, I'm Nidhish Vaishnav"
   />
 
