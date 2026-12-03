@@ -5,11 +5,11 @@
   <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"
     width="100%" alt="Neon Divider" />
 
-  <!-- Hanging Spider-Man GIF -->
+  <!-- Hanging Upside-Down Spider-Man GIF (Continuously Animated) -->
   <img
-    src="https://media.giphy.com/media/3dqrTetHd0dKwrqj8w/giphy.gif"
-    width="180"
-    alt="Hanging Spider-Man" />
+    src="https://media1.tenor.com/m/9s3gx2sXBGIAAAAC/spider-man-tom-holland.gif"
+    width="200"
+    alt="Hanging Upside-Down Spider-Man" />
 
   <br />
 
@@ -260,7 +260,6 @@ boolean openToCollab = true;
   <h2>🚀 Let's Connect &amp; Collaborate</h2>
   <p><sub>Always open to interesting conversations, backend projects, and developer communities.</sub></p>
   <br />
-  
 
   <a href="https://www.linkedin.com/in/nidhish-vaishnav-0aa288386/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
