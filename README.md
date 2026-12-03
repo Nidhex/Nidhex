@@ -1,53 +1,64 @@
 <a id="top"></a>
 
-<!-- ==================== HERO SECTION ==================== -->
+<!-- ==================== HERO SECTION (SPIDER-MAN VIBE) ==================== -->
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Neon Divider" />
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"
+    width="100%" alt="Neon Divider" />
 
-  <br /><br />
-
-  <sub><code>01 / PORTFOLIO</code> &nbsp;•&nbsp; <code>@NIDHEX</code> &nbsp;•&nbsp; <code>CSE '29</code></sub>
-
-  <br /><br />
-
-  <!-- Classy Animated Name Header (Syne Display Font, full width headroom to prevent clipping) -->
+  <!-- Hanging Spider-Man GIF -->
   <img
-    src="https://readme-typing-svg.demolab.com?font=Syne&weight=800&size=34&duration=2800&pause=2400&color=F0F6FC&center=true&vCenter=true&repeat=true&width=1050&height=65&lines=Hey%2C+I'm+Nidhish+Vaishnav.;Nidhish+Vaishnav+%E2%80%A2+%40Nidhex"
-    alt="Hey, I'm Nidhish Vaishnav"
-  />
+    src="https://media.giphy.com/media/3dqrTetHd0dKwrqj8w/giphy.gif"
+    width="180"
+    alt="Hanging Spider-Man" />
 
   <br />
 
-  <!-- Classy Subtitle (Plus Jakarta Sans) -->
+  <sub><code>🕷️ FRIENDLY NEIGHBORHOOD DEV</code> &nbsp;•&nbsp; <code>@NIDHEX</code> &nbsp;•&nbsp; <code>CSE '29</code></sub>
+
+  <br /><br />
+
+  <!-- Display Name Header (Bebas Neue) -->
   <img
-    src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=500&size=18&duration=2600&pause=1600&color=8B949E&center=true&vCenter=true&repeat=true&width=760&height=38&lines=Your+friendly+neighborhood+developer.;CSE+'29+%E2%80%A2+Java%2C+DSA+%26+Backend+Engineering;Learn+%E2%86%92+Build+%E2%86%92+Debug+%E2%86%92+Repeat"
-    alt="Developer Tagline"
-  />
+    src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&weight=400&size=52&duration=2800&pause=2400&color=F8FAFC&center=true&vCenter=true&repeat=true&width=900&height=72&lines=HEY%2C+I'M+NIDHISH+VAISHNAV;NIDHISH+VAISHNAV+%E2%80%A2+%40NIDHEX"
+    alt="Hey, I'm Nidhish Vaishnav" />
 
   <br />
 
-  <!-- Live Status HUD Badges -->
-  <img src="https://img.shields.io/badge/SYSTEM-ONLINE-10b981?style=for-the-badge&logo=statuspage&logoColor=white" alt="System Online" />
-  <img src="https://komarev.com/ghpvc/?username=Nidhex&label=PROFILE+VIEWS&color=6366f1&style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/Nidhex?label=Followers&style=for-the-badge&color=0ea5e9&logo=github" alt="GitHub Followers" />
-  <img src="https://img.shields.io/badge/Focus-Java_%E2%80%A2_DSA_%E2%80%A2_Backend-8b5cf6?style=for-the-badge" alt="Current Focus" />
-  <img src="https://img.shields.io/badge/Status-Open_to_Collaborate-f59e0b?style=for-the-badge" alt="Open to Collaborate" />
+  <!-- Spider-Man Tagline (Outfit Font, Crimson Accent) -->
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Outfit&weight=500&size=19&duration=2600&pause=1600&color=F43F5E&center=true&vCenter=true&repeat=true&width=820&height=38&lines=Your+friendly+neighborhood+developer+%F0%9F%95%B7%EF%B8%8F;Swinging+through+Java%2C+DSA+%26+Backend+%F0%9F%95%B8%EF%B8%8F;Learn+%E2%86%92+Build+%E2%86%92+Debug+%E2%86%92+Repeat+%E2%9A%A1"
+    alt="Your friendly neighborhood developer" />
+
+  <br />
+
+  <!-- Spider-Man Red & Blue Status Badges -->
+  <img src="https://img.shields.io/badge/SPIDER--SENSE-ONLINE-e11d48?style=for-the-badge&logo=statuspage&logoColor=white"
+    alt="Spider-Sense Online" />
+  <img src="https://komarev.com/ghpvc/?username=Nidhex&label=PROFILE+VIEWS&color=2563eb&style=for-the-badge"
+    alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/Nidhex?label=Followers&style=for-the-badge&color=0ea5e9&logo=github"
+    alt="GitHub Followers" />
+  <img src="https://img.shields.io/badge/Focus-Java_%E2%80%A2_DSA_%E2%80%A2_Backend-e11d48?style=for-the-badge"
+    alt="Current Focus" />
+  <img src="https://img.shields.io/badge/Status-Open_to_Collaborate-2563eb?style=for-the-badge"
+    alt="Open to Collaborate" />
 
   <br /><br />
 
   <!-- Engineering Loop Pipeline -->
-  <img src="https://img.shields.io/badge/01-LEARN-0ea5e9?style=for-the-badge" alt="Learn" />
-  &nbsp;➔&nbsp;
-  <img src="https://img.shields.io/badge/02-BUILD-6366f1?style=for-the-badge" alt="Build" />
-  &nbsp;➔&nbsp;
-  <img src="https://img.shields.io/badge/03-DEBUG-a855f7?style=for-the-badge" alt="Debug" />
-  &nbsp;➔&nbsp;
-  <img src="https://img.shields.io/badge/04-REPEAT-10b981?style=for-the-badge" alt="Repeat" />
+  <img src="https://img.shields.io/badge/01-LEARN-e11d48?style=for-the-badge" alt="Learn" />
+  &nbsp;🕸️&nbsp;
+  <img src="https://img.shields.io/badge/02-BUILD-2563eb?style=for-the-badge" alt="Build" />
+  &nbsp;🕸️&nbsp;
+  <img src="https://img.shields.io/badge/03-DEBUG-e11d48?style=for-the-badge" alt="Debug" />
+  &nbsp;🕸️&nbsp;
+  <img src="https://img.shields.io/badge/04-REPEAT-0ea5e9?style=for-the-badge" alt="Repeat" />
 </div>
 
 <br />
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Neon Divider" />
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"
+  width="100%" alt="Neon Divider" />
 
 <br />
 
@@ -56,12 +67,12 @@
 
 ```java
 public class Nidhex {
-    String name     = "Nidhish Vaishnav";
-    String degree   = "B.Tech CSE '29";
-    String[] focus  = {"Java", "Data Structures & Algorithms", "Backend Development"};
-    String[] stack  = {"C++", "JavaScript", "Node.js", "Express", "React", "MySQL", "MongoDB", "Azure"};
-    String mindset  = "Build -> Break -> Debug -> Rebuild";
-    boolean openToCollab = true;
+String name = "Nidhish Vaishnav";
+String degree = "B.Tech CSE '29";
+String[] focus = {"Java", "Data Structures & Algorithms", "Backend Development"};
+String[] stack = {"C++", "JavaScript", "Node.js", "Express", "React", "MySQL", "MongoDB", "Azure"};
+String mindset = "Build -> Break -> Debug -> Rebuild";
+boolean openToCollab = true;
 }
 ```
 
@@ -75,19 +86,19 @@ public class Nidhex {
     <td width="62%" valign="middle">
       <p align="left">
         🎓 <b>Computer Science &amp; Engineering Student</b> — <code>CSE '29</code><br /><br />
-        ☕ <b>Currently Mastering:</b> <code>Java</code>, <code>DSA</code>, and <code>Backend Architecture</code><br /><br />
-        💻 <b>What I Do:</b> Exploring code, solving algorithmic challenges, and shipping web &amp; backend projects<br /><br />
-        🚀 <b>Engineering Mindset:</b> Learning by <i>building, breaking, debugging, and rebuilding</i> from first principles<br /><br />
+        ☕ <b>Currently Mastering:</b> <code>Java</code>, <code>DSA</code>, and
+        <code>Backend Architecture</code><br /><br />
+        💻 <b>What I Do:</b> Exploring code, solving algorithmic challenges, and shipping web &amp; backend
+        projects<br /><br />
+        🚀 <b>Engineering Mindset:</b> Learning by <i>building, breaking, debugging, and rebuilding</i> from first
+        principles<br /><br />
         🔁 <b>Daily Loop:</b> <kbd>Learn</kbd> → <kbd>Build</kbd> → <kbd>Debug</kbd> → <kbd>Repeat</kbd><br /><br />
         🤝 <b>Open To:</b> Open-source backend tools, Java/Node.js APIs, and hackathon builds
       </p>
     </td>
     <td width="38%" align="center" valign="middle">
-      <img
-        src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif"
-        width="300"
-        alt="Developer Coding"
-      />
+      <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif"
+        width="300" alt="Developer Coding" />
       <br />
       <sub><i>"First, solve the problem. Then, write the code."</i></sub>
     </td>
@@ -122,11 +133,8 @@ public class Nidhex {
   <details>
     <summary><b>🕺 Click for a Developer Vibe Check</b></summary>
     <br />
-    <img
-      src="https://user-images.githubusercontent.com/74038190/212747107-5b654ba5-31c6-4366-b42b-51b822e9bc52.gif"
-      width="240"
-      alt="Dancing Vibe GIF"
-    />
+    <img src="https://user-images.githubusercontent.com/74038190/212747107-5b654ba5-31c6-4366-b42b-51b822e9bc52.gif"
+      width="240" alt="Dancing Vibe GIF" />
     <br />
     <sub><i>When the code finally compiles with 0 errors and 0 warnings.</i></sub>
   </details>
@@ -134,7 +142,8 @@ public class Nidhex {
 
 <br />
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Neon Divider" />
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"
+  width="100%" alt="Neon Divider" />
 
 <br />
 
@@ -178,7 +187,8 @@ public class Nidhex {
       </td>
       <td align="center" width="33%" valign="top">
         <h3>🛠️ Tools &amp; IDEs</h3>
-        <img src="https://skillicons.dev/icons?i=vscode,idea,git,github,npm&theme=dark" alt="VS Code, IntelliJ, Git, GitHub, npm" />
+        <img src="https://skillicons.dev/icons?i=vscode,idea,git,github,npm&theme=dark"
+          alt="VS Code, IntelliJ, Git, GitHub, npm" />
         <br />
         <sub>VS Code • IntelliJ • Git • GitHub • npm</sub>
       </td>
@@ -188,7 +198,8 @@ public class Nidhex {
 
 <br />
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Neon Divider" />
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"
+  width="100%" alt="Neon Divider" />
 
 <br />
 
@@ -199,45 +210,34 @@ public class Nidhex {
   <!-- GitHub Stats & Top Languages (Auto-updated via GitHub Actions) -->
   <img
     src="https://raw.githubusercontent.com/Nidhex/Nidhex/stats-output/stats.svg?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1"
-    height="175"
-    alt="Nidhex GitHub Stats"
-  />
+    height="175" alt="Nidhex GitHub Stats" />
   <img
     src="https://raw.githubusercontent.com/Nidhex/Nidhex/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2"
-    height="175"
-    alt="Nidhex Top Languages"
-  />
+    height="175" alt="Nidhex Top Languages" />
 
   <br /><br />
 
   <!-- Streak Stats -->
-  <img
-    src="https://streak-stats.demolab.com?user=Nidhex&theme=dracula&hide_border=false&border=44475a"
-    alt="Nidhex GitHub Streak"
-  />
+  <img src="https://streak-stats.demolab.com?user=Nidhex&theme=dracula&hide_border=false&border=44475a"
+    alt="Nidhex GitHub Streak" />
 
   <br /><br />
 
   <!-- Pac-Man Contribution Graph (Theme-aware) -->
   <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/Nidhex/Nidhex/pacman-output/pacman-contribution-graph-dark.svg?game=pacman"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/Nidhex/Nidhex/pacman-output/pacman-contribution-graph.svg?game=pacman"
-    />
-    <img
-      alt="Pacman Contribution Graph"
-      src="https://raw.githubusercontent.com/Nidhex/Nidhex/pacman-output/pacman-contribution-graph.svg?game=pacman"
-    />
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/Nidhex/Nidhex/pacman-output/pacman-contribution-graph-dark.svg?game=pacman" />
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/Nidhex/Nidhex/pacman-output/pacman-contribution-graph.svg?game=pacman" />
+    <img alt="Pacman Contribution Graph"
+      src="https://raw.githubusercontent.com/Nidhex/Nidhex/pacman-output/pacman-contribution-graph.svg?game=pacman" />
   </picture>
 </div>
 
 <br />
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Neon Divider" />
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"
+  width="100%" alt="Neon Divider" />
 
 <br />
 
@@ -250,7 +250,8 @@ public class Nidhex {
 
 <br />
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Neon Divider" />
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"
+  width="100%" alt="Neon Divider" />
 
 <br />
 
@@ -261,16 +262,20 @@ public class Nidhex {
   <br />
 
   <a href="https://www.linkedin.com/in/nidhish-vaishnav-0aa288386/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
+      alt="LinkedIn" />
   </a>
   <a href="https://x.com/nidhex" target="_blank">
-    <img src="https://img.shields.io/badge/X_(@nidhex)-000000?style=for-the-badge&logo=x&logoColor=white" alt="X / Twitter" />
+    <img src="https://img.shields.io/badge/X_(@nidhex)-000000?style=for-the-badge&logo=x&logoColor=white"
+      alt="X / Twitter" />
   </a>
   <a href="https://www.instagram.com/nidhish_vshn07?igsi=MWptdnlybmxjZXdpaQ==" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"
+      alt="Instagram" />
   </a>
   <a href="https://t.me/Nidsss1003" target="_blank">
-    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
+    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"
+      alt="Telegram" />
   </a>
   <a href="mailto:nidsvaishnav10@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
@@ -281,7 +286,9 @@ public class Nidhex {
 
 <!-- ==================== FOOTER ==================== -->
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Neon Divider" />
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"
+    width="100%" alt="Neon Divider" />
   <br /><br />
-  <sub>⚡ Crafted with ☕ &amp; 💻 by <b>Nidhish Vaishnav</b> (<a href="https://github.com/Nidhex">@Nidhex</a>) • <a href="#top">Back to Top ↑</a></sub>
+  <sub>⚡ Crafted with ☕ &amp; 💻 by <b>Nidhish Vaishnav</b> (<a href="https://github.com/Nidhex">@Nidhex</a>) • <a
+      href="#top">Back to Top ↑</a></sub>
 </div>
