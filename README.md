@@ -241,12 +241,48 @@ boolean openToCollab = true;
 
 <br />
 
-<!-- ==================== DEVELOPER THOUGHTS ==================== -->
-<h2 align="left">💭 Developer Thoughts</h2>
+<!-- ==================== MARVEL DEV PROTOCOL ==================== -->
+<h2 align="left">🛡️ The Avengers Dev Protocol</h2>
 
-> *"Talk is cheap. Show me the code."* — **Linus Torvalds**
->
-> *"Learn → Build → Debug → Repeat."* — **Nidhish Vaishnav (`@Nidhex`)**
+<div align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&weight=400&size=28&duration=3000&pause=2000&color=F43F5E&center=true&vCenter=true&repeat=true&width=820&height=46&lines=WITH+GREAT+CODE+COMES+GREAT+RESPONSIBILITY;SOMETIMES+YOU+GOTTA+RUN+BEFORE+YOU+CAN+WALK;I+CAN+DO+THIS+ALL+DAY+%E2%80%94+EVEN+AT+3+AM+DEBUGGING"
+    alt="Marvel Engineering Creed" />
+</div>
+
+<table>
+  <tr>
+    <td width="42%" align="center" valign="middle">
+      <img
+        src="https://media.giphy.com/media/xUPGcxBOVVEP4oAMeY/giphy.gif"
+        width="340"
+        alt="Tony Stark Hologram Interface" />
+      <br />
+      <sub><i>"J.A.R.V.I.S., run the test suite and deploy."</i></sub>
+    </td>
+    <td width="58%" valign="middle">
+      <p align="left">
+        🕷️ <b>Spider-Man — Responsibility:</b><br />
+        <i>"With great power comes great responsibility."</i><br />
+        <sub>Write clean, secure, and maintainable code that holds up in production.</sub>
+        <br /><br />
+        🦾 <b>Tony Stark — Iteration:</b><br />
+        <i>"Sometimes you gotta run before you can walk."</i><br />
+        <sub>Build fearlessly, break things in dev, debug fast, and keep upgrading the suit.</sub>
+        <br /><br />
+        🛡️ <b>Captain America — Grit:</b><br />
+        <i>"I can do this all day."</i><br />
+        <sub>Daily DSA reps, patient root-cause debugging, and never quitting on a tough bug.</sub>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/🕷️_SPIDER--MAN-CLEAN_CODE-e11d48?style=for-the-badge" alt="Spider-Man Clean Code" />
+  <img src="https://img.shields.io/badge/🦾_STARK_LABS-BUILD_&_ITERATE-f59e0b?style=for-the-badge" alt="Stark Labs Iterate" />
+  <img src="https://img.shields.io/badge/🛡️_CAPTAIN_AMERICA-GRIT_&_DSA-2563eb?style=for-the-badge" alt="Captain America Grit" />
+</div>
 
 <br />
 
