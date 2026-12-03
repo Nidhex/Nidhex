@@ -1,6 +1,6 @@
 <a id="top"></a>
 
-<!-- ==================== HERO SECTION (SPIDER-MAN VIBE) ==================== -->
+<!-- ==================== HERO SECTION (SPIDER-MAN / MARVEL VIBE) ==================== -->
 <div align="center">
   <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"
     width="100%" alt="Neon Divider" />
@@ -13,7 +13,7 @@
 
   <br />
 
-  <sub><code>🕷️ FRIENDLY NEIGHBORHOOD DEV</code> &nbsp;•&nbsp; <code>@NIDHEX</code> &nbsp;•&nbsp; <code>CSE '29</code></sub>
+  <sub><code>🕷️ EARTH-616 // FRIENDLY NEIGHBORHOOD DEV</code> &nbsp;•&nbsp; <code>@NIDHEX</code> &nbsp;•&nbsp; <code>CSE '29</code></sub>
 
   <br /><br />
 
@@ -31,7 +31,7 @@
 
   <br />
 
-  <!-- Spider-Man Red & Blue Status Badges -->
+  <!-- Marvel Red & Blue Status Badges -->
   <img src="https://img.shields.io/badge/SPIDER--SENSE-ONLINE-e11d48?style=for-the-badge&logo=statuspage&logoColor=white"
     alt="Spider-Sense Online" />
   <img src="https://komarev.com/ghpvc/?username=Nidhex&label=PROFILE+VIEWS&color=2563eb&style=for-the-badge"
@@ -40,7 +40,7 @@
     alt="GitHub Followers" />
   <img src="https://img.shields.io/badge/Focus-Java_%E2%80%A2_DSA_%E2%80%A2_Backend-e11d48?style=for-the-badge"
     alt="Current Focus" />
-  <img src="https://img.shields.io/badge/Status-Open_to_Collaborate-2563eb?style=for-the-badge"
+  <img src="https://img.shields.io/badge/Avengers_Initiative-Open_to_Collab-2563eb?style=for-the-badge"
     alt="Open to Collaborate" />
 
   <br /><br />
@@ -62,65 +62,66 @@
 
 <br />
 
-<!-- ==================== WHOAMI (JAVA SPEC) ==================== -->
-<h2 align="left">⚡ <code>Nidhex.java</code> — At a Glance</h2>
+<!-- ==================== STARK OS SPEC ==================== -->
+<h2 align="left">🦾 <code>StarkOS_Nidhex.java</code> — Hero Dossier</h2>
 
 ```java
-public class Nidhex {
-String name = "Nidhish Vaishnav";
-String degree = "B.Tech CSE '29";
-String[] focus = {"Java", "Data Structures & Algorithms", "Backend Development"};
-String[] stack = {"C++", "JavaScript", "Node.js", "Express", "React", "MySQL", "MongoDB", "Azure"};
-String mindset = "Build -> Break -> Debug -> Rebuild";
-boolean openToCollab = true;
+// J.A.R.V.I.S. Developer Profile — Earth-616
+public class AvengerNidhex {
+    String codename = "Nidhex";
+    String identity = "Nidhish Vaishnav";
+    String academy  = "B.Tech CSE '29";
+    String[] powers = {"Java", "Data Structures & Algorithms", "Backend Engineering"};
+    String[] armory = {"C++", "JavaScript", "Node.js", "Express", "React", "MySQL", "MongoDB", "Azure"};
+    String protocol = "Learn -> Build -> Debug -> Repeat";
+    boolean readyForMission = true;
 }
 ```
 
 <br />
 
-<!-- ==================== ABOUT ME ==================== -->
-<h2 align="left">👨‍💻 About Me</h2>
+<!-- ==================== S.H.I.E.L.D. DOSSIER: ABOUT ME ==================== -->
+<h2 align="left">🕷️ S.H.I.E.L.D. Dossier — About Me</h2>
 
 <table>
   <tr>
     <td width="62%" valign="middle">
       <p align="left">
-        🎓 <b>Computer Science &amp; Engineering Student</b> — <code>CSE '29</code><br /><br />
-        ☕ <b>Currently Mastering:</b> <code>Java</code>, <code>DSA</code>, and
-        <code>Backend Architecture</code><br /><br />
-        💻 <b>What I Do:</b> Exploring code, solving algorithmic challenges, and shipping web &amp; backend
-        projects<br /><br />
-        🚀 <b>Engineering Mindset:</b> Learning by <i>building, breaking, debugging, and rebuilding</i> from first
-        principles<br /><br />
-        🔁 <b>Daily Loop:</b> <kbd>Learn</kbd> → <kbd>Build</kbd> → <kbd>Debug</kbd> → <kbd>Repeat</kbd><br /><br />
-        🤝 <b>Open To:</b> Open-source backend tools, Java/Node.js APIs, and hackathon builds
+        🎓 <b>Academy:</b> Computer Science &amp; Engineering — <code>CSE '29</code><br /><br />
+        ⚡ <b>Core Superpowers:</b> <code>Java</code>, <code>DSA</code>, and <code>Backend Architecture</code><br /><br />
+        🕸️ <b>Daily Missions:</b> Exploring code, solving algorithmic challenges, and shipping web &amp; backend projects<br /><br />
+        🦾 <b>Suit Upgrades:</b> Learning by <i>building, breaking, debugging, and rebuilding</i> from first principles<br /><br />
+        🔁 <b>Training Loop:</b> <kbd>Learn</kbd> → <kbd>Build</kbd> → <kbd>Debug</kbd> → <kbd>Repeat</kbd><br /><br />
+        🤝 <b>Avengers Initiative:</b> Open-source backend tools, Java/Node.js APIs, and hackathon builds
       </p>
     </td>
     <td width="38%" align="center" valign="middle">
-      <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif"
-        width="300" alt="Developer Coding" />
+      <img
+        src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif"
+        width="300"
+        alt="Developer Coding" />
       <br />
-      <sub><i>"First, solve the problem. Then, write the code."</i></sub>
+      <sub><i>"With great code comes great responsibility."</i></sub>
     </td>
   </tr>
 </table>
 
 <br />
 
-<!-- Current Focus Pillars -->
+<!-- Infinity Focus Pillars -->
 <div align="center">
   <table>
     <tr>
       <td align="center" width="33%" valign="top">
-        <h3>☕ Java &amp; DSA</h3>
-        <sub>Strengthening core problem-solving, OOP design, and algorithmic efficiency.</sub>
+        <h3>🔵 Space Stone — Java &amp; DSA</h3>
+        <sub>Mastering core problem-solving, OOP design, and algorithmic efficiency.</sub>
       </td>
       <td align="center" width="33%" valign="top">
-        <h3>⚙️ Backend &amp; APIs</h3>
-        <sub>Building scalable REST services with Node.js, Express, MySQL &amp; MongoDB.</sub>
+        <h3>🔴 Reality Stone — Backend &amp; APIs</h3>
+        <sub>Engineering scalable REST services with Node.js, Express, MySQL &amp; MongoDB.</sub>
       </td>
       <td align="center" width="33%" valign="top">
-        <h3>🔐 Cloud &amp; Security</h3>
+        <h3>🟣 Power Stone — Cloud &amp; Security</h3>
         <sub>Exploring Microsoft Azure fundamentals, auth flows, and resilient systems.</sub>
       </td>
     </tr>
@@ -131,12 +132,14 @@ boolean openToCollab = true;
 
 <div align="center">
   <details>
-    <summary><b>🕺 Click for a Developer Vibe Check</b></summary>
+    <summary><b>🕺 Click for a Spider-Verse Vibe Check</b></summary>
     <br />
-    <img src="https://user-images.githubusercontent.com/74038190/212747107-5b654ba5-31c6-4366-b42b-51b822e9bc52.gif"
-      width="240" alt="Dancing Vibe GIF" />
+    <img
+      src="https://user-images.githubusercontent.com/74038190/212747107-5b654ba5-31c6-4366-b42b-51b822e9bc52.gif"
+      width="240"
+      alt="Dancing Vibe GIF" />
     <br />
-    <sub><i>When the code finally compiles with 0 errors and 0 warnings.</i></sub>
+    <sub><i>When J.A.R.V.I.S. reports 0 errors and 0 warnings in production.</i></sub>
   </details>
 </div>
 
@@ -147,8 +150,8 @@ boolean openToCollab = true;
 
 <br />
 
-<!-- ==================== TECH ARSENAL ==================== -->
-<h2 align="left">⚔️ Tech Arsenal</h2>
+<!-- ==================== STARK ARMORY: TECH ARSENAL ==================== -->
+<h2 align="left">⚔️ Stark Armory — Tech Arsenal</h2>
 
 <div align="center">
   <table>
@@ -160,13 +163,13 @@ boolean openToCollab = true;
         <sub>Java • C++ • JavaScript</sub>
       </td>
       <td align="center" width="33%" valign="top">
-        <h3>🌐 Frontend</h3>
+        <h3>🌐 Frontend HUD</h3>
         <img src="https://skillicons.dev/icons?i=html,css,react&theme=dark" alt="HTML5, CSS3, React" />
         <br />
         <sub>HTML5 • CSS3 • React</sub>
       </td>
       <td align="center" width="33%" valign="top">
-        <h3>⚙️ Backend</h3>
+        <h3>⚙️ Stark Core (Backend)</h3>
         <img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="Node.js, Express" />
         <br />
         <sub>Node.js • Express.js</sub>
@@ -174,19 +177,19 @@ boolean openToCollab = true;
     </tr>
     <tr>
       <td align="center" width="33%" valign="top">
-        <h3>🔐 Cloud &amp; Security</h3>
+        <h3>🔐 S.H.I.E.L.D. Cloud</h3>
         <img src="https://skillicons.dev/icons?i=azure&theme=dark" alt="Microsoft Azure" />
         <br />
         <sub>Microsoft Azure</sub>
       </td>
       <td align="center" width="33%" valign="top">
-        <h3>🗄️ Databases</h3>
+        <h3>🗄️ Data Vaults</h3>
         <img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark" alt="MySQL, MongoDB" />
         <br />
         <sub>MySQL • MongoDB</sub>
       </td>
       <td align="center" width="33%" valign="top">
-        <h3>🛠️ Tools &amp; IDEs</h3>
+        <h3>🛠️ Workshop Tools</h3>
         <img src="https://skillicons.dev/icons?i=vscode,idea,git,github,npm&theme=dark"
           alt="VS Code, IntelliJ, Git, GitHub, npm" />
         <br />
@@ -203,33 +206,39 @@ boolean openToCollab = true;
 
 <br />
 
-<!-- ==================== GITHUB ANALYTICS ==================== -->
-<h2 align="left">📈 The Numbers &amp; Activity</h2>
+<!-- ==================== J.A.R.V.I.S. TELEMETRY ==================== -->
+<h2 align="left">📊 J.A.R.V.I.S. Telemetry — The Numbers</h2>
 
 <div align="center">
   <!-- GitHub Stats & Top Languages (Auto-updated via GitHub Actions) -->
   <img
     src="https://raw.githubusercontent.com/Nidhex/Nidhex/stats-output/stats.svg?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1"
-    height="175" alt="Nidhex GitHub Stats" />
+    height="175"
+    alt="Nidhex GitHub Stats" />
   <img
     src="https://raw.githubusercontent.com/Nidhex/Nidhex/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2"
-    height="175" alt="Nidhex Top Languages" />
+    height="175"
+    alt="Nidhex Top Languages" />
 
   <br /><br />
 
   <!-- Streak Stats -->
-  <img src="https://streak-stats.demolab.com?user=Nidhex&theme=dracula&hide_border=false&border=44475a"
+  <img
+    src="https://streak-stats.demolab.com?user=Nidhex&theme=dracula&hide_border=false&border=44475a"
     alt="Nidhex GitHub Streak" />
 
   <br /><br />
 
   <!-- Pac-Man Contribution Graph (Theme-aware) -->
   <picture>
-    <source media="(prefers-color-scheme: dark)"
+    <source
+      media="(prefers-color-scheme: dark)"
       srcset="https://raw.githubusercontent.com/Nidhex/Nidhex/pacman-output/pacman-contribution-graph-dark.svg?game=pacman" />
-    <source media="(prefers-color-scheme: light)"
+    <source
+      media="(prefers-color-scheme: light)"
       srcset="https://raw.githubusercontent.com/Nidhex/Nidhex/pacman-output/pacman-contribution-graph.svg?game=pacman" />
-    <img alt="Pacman Contribution Graph"
+    <img
+      alt="Pacman Contribution Graph"
       src="https://raw.githubusercontent.com/Nidhex/Nidhex/pacman-output/pacman-contribution-graph.svg?game=pacman" />
   </picture>
 </div>
@@ -291,10 +300,10 @@ boolean openToCollab = true;
 
 <br />
 
-<!-- ==================== CONNECT & COLLABORATE ==================== -->
+<!-- ==================== AVENGERS ASSEMBLE: CONNECT ==================== -->
 <div align="center">
-  <h2>🚀 Let's Connect &amp; Collaborate</h2>
-  <p><sub>Always open to interesting conversations, backend projects, and developer communities.</sub></p>
+  <h2>📡 Avengers Assemble — Let's Connect</h2>
+  <p><sub>Always open to interesting missions, backend projects, and developer communities.</sub></p>
   <br />
 
   <a href="https://www.linkedin.com/in/nidhish-vaishnav-0aa288386/" target="_blank">
@@ -314,7 +323,8 @@ boolean openToCollab = true;
       alt="Telegram" />
   </a>
   <a href="mailto:nidsvaishnav10@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"
+      alt="Gmail" />
   </a>
 </div>
 
@@ -325,6 +335,5 @@ boolean openToCollab = true;
   <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"
     width="100%" alt="Neon Divider" />
   <br /><br />
-  <sub>⚡ Crafted with ☕ &amp; 💻 by <b>Nidhish Vaishnav</b> (<a href="https://github.com/Nidhex">@Nidhex</a>) • <a
-      href="#top">Back to Top ↑</a></sub>
+  <sub>⚡ Forged in Stark Labs with ☕ &amp; 💻 by <b>Nidhish Vaishnav</b> (<a href="https://github.com/Nidhex">@Nidhex</a>) • <a href="#top">Back to Top ↑</a></sub>
 </div>
