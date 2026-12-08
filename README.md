@@ -167,29 +167,29 @@ public class Nidhex {
       </td>
       <td align="center" width="33%" valign="top">
         <h3>🌐 Frontend</h3>
-        <img src="https://skillicons.dev/icons?i=html,css,react&theme=dark" alt="HTML5, CSS3, React" />
+        <img src="https://skillicons.dev/icons?i=html,css,tailwind,react&theme=dark" alt="HTML5, CSS3, Tailwind CSS, React" />
         <br />
-        <sub>HTML5 • CSS3 • React</sub>
+        <sub>HTML5 • CSS3 • Tailwind • React</sub>
       </td>
       <td align="center" width="33%" valign="top">
         <h3>⚙️ Backend</h3>
-        <img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="Node.js, Express" />
+        <img src="https://skillicons.dev/icons?i=nodejs,express,postman&theme=dark" alt="Node.js, Express, Postman" />
         <br />
-        <sub>Node.js • Express.js</sub>
+        <sub>Node.js • Express.js • Postman</sub>
       </td>
     </tr>
     <tr>
       <td align="center" width="33%" valign="top">
-        <h3>🔐 Cloud &amp; Security</h3>
-        <img src="https://skillicons.dev/icons?i=azure&theme=dark" alt="Microsoft Azure" />
+        <h3>🗄️ Databases &amp; BaaS</h3>
+        <img src="https://skillicons.dev/icons?i=mysql,mongodb,redis,firebase&theme=dark" alt="MySQL, MongoDB, Redis, Firebase" />
         <br />
-        <sub>Microsoft Azure</sub>
+        <sub>MySQL • MongoDB • Redis • Firebase</sub>
       </td>
       <td align="center" width="33%" valign="top">
-        <h3>🗄️ Databases</h3>
-        <img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark" alt="MySQL, MongoDB" />
+        <h3>☁️ Cloud &amp; DevOps</h3>
+        <img src="https://skillicons.dev/icons?i=azure,docker,vercel,cloudflare,linux&theme=dark" alt="Azure, Docker, Vercel, Cloudflare, Linux" />
         <br />
-        <sub>MySQL • MongoDB</sub>
+        <sub>Azure • Docker • Vercel • Cloudflare • Linux</sub>
       </td>
       <td align="center" width="33%" valign="top">
         <h3>🛠️ Tools &amp; IDEs</h3>
