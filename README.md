@@ -247,19 +247,31 @@ public class Nidhex {
 
 <br />
 
-<!-- ==================== AESTHETIC SHOWCASE ==================== -->
+<!-- ==================== CODING RHYTHM & QUEST LOG ==================== -->
+<h2 align="left">🕸️ Coding Rhythm &amp; Live Quest Log</h2>
+
 <div align="center">
-  <h2>✨ A Leap of Faith</h2>
-  <br />
   <img
-    src="https://media1.tenor.com/m/HdugRtVMHkMAAAAC/miles-morales.gif"
-    width="480"
-    alt="Spider-Verse Aesthetic" />
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Nidhex&theme=dracula"
+    width="95%"
+    alt="Nidhex Contribution Timeline" />
+
   <br /><br />
+
   <img
-    src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&style=italic&weight=500&size=24&duration=3200&pause=2400&color=E2E8F0&center=true&vCenter=true&repeat=true&width=760&height=48&lines=That's+all+it+is%2C+Miles.+A+leap+of+faith.;Great+power+comes+with+clean+architecture."
-    alt="Aesthetic Quote" />
+    src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Nidhex&theme=dracula&utcOffset=5.5"
+    alt="Nidhex Productive Coding Hours (IST)" />
 </div>
+
+<br />
+
+```diff
+@@ 🕷️ NIDHEX // LIVE QUEST LOG @@
++ [ACTIVE]   Java, DSA & Spring Boot Backend Engineering
++ [ACTIVE]   Python & AI / ML Foundations
++ [SHIPPING] Full-Stack Apps with React, Node.js, Redis & Docker
+- [ALERT]    "Just one more bug fix" -> 3 hours later 🕸️
+```
 
 <br />
 
