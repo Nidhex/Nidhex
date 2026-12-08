@@ -26,7 +26,7 @@
 
   <!-- Spider-Man Tagline (Outfit Font, Crimson Accent) -->
   <img
-    src="https://readme-typing-svg.demolab.com?font=Outfit&weight=500&size=19&duration=2600&pause=1600&color=F43F5E&center=true&vCenter=true&repeat=true&width=820&height=38&lines=Your+friendly+neighborhood+developer+%F0%9F%95%B7%EF%B8%8F;Swinging+through+Java%2C+DSA+%26+Backend+%F0%9F%95%B8%EF%B8%8F;Learn+%E2%86%92+Build+%E2%86%92+Debug+%E2%86%92+Repeat+%E2%9A%A1"
+    src="https://readme-typing-svg.demolab.com?font=Outfit&weight=500&size=19&duration=2600&pause=1600&color=F43F5E&center=true&vCenter=true&repeat=true&width=820&height=38&lines=Your+friendly+neighborhood+developer+%F0%9F%95%B7%EF%B8%8F;Swinging+through+Java%2C+DSA%2C+Backend+%26+AI%2FML+%F0%9F%95%B8%EF%B8%8F;Learn+%E2%86%92+Build+%E2%86%92+Debug+%E2%86%92+Repeat+%E2%9A%A1"
     alt="Your friendly neighborhood developer" />
 
   <br />
@@ -38,7 +38,7 @@
     alt="Profile Views" />
   <img src="https://img.shields.io/github/followers/Nidhex?label=Followers&style=for-the-badge&color=0ea5e9&logo=github"
     alt="GitHub Followers" />
-  <img src="https://img.shields.io/badge/Focus-Java_%E2%80%A2_DSA_%E2%80%A2_Backend-e11d48?style=for-the-badge"
+  <img src="https://img.shields.io/badge/Focus-Java_%E2%80%A2_DSA_%E2%80%A2_Backend_%E2%80%A2_AI%2FML-e11d48?style=for-the-badge"
     alt="Current Focus" />
   <img src="https://img.shields.io/badge/Status-Open_to_Collaborate-2563eb?style=for-the-badge"
     alt="Open to Collaborate" />
@@ -67,12 +67,13 @@
 
 ```java
 public class Nidhex {
-String name = "Nidhish Vaishnav";
-String degree = "B.Tech CSE '29";
-String[] focus = {"Java", "Data Structures & Algorithms", "Backend Development"};
-String[] stack = {"C++", "JavaScript", "Node.js", "Express", "React", "MySQL", "MongoDB", "Azure"};
-String mindset = "Build -> Break -> Debug -> Rebuild";
-boolean openToCollab = true;
+    String name              = "Nidhish Vaishnav";
+    String degree            = "B.Tech CSE '29";
+    String[] focus           = {"Java", "Data Structures & Algorithms", "Backend Development", "AI / ML"};
+    String[] stack           = {"Python", "C++", "JavaScript", "Node.js", "Express", "React", "MySQL", "MongoDB", "Azure"};
+    String currentlyLearning = "Machine Learning & Intelligent Systems";
+    String mindset           = "Build -> Break -> Debug -> Rebuild";
+    boolean openToCollab     = true;
 }
 ```
 
@@ -86,14 +87,14 @@ boolean openToCollab = true;
     <td width="62%" valign="middle">
       <p align="left">
         🎓 <b>Computer Science &amp; Engineering Student</b> — <code>CSE '29</code><br /><br />
-        ☕ <b>Currently Mastering:</b> <code>Java</code>, <code>DSA</code>, and
-        <code>Backend Architecture</code><br /><br />
-        💻 <b>What I Do:</b> Exploring code, solving algorithmic challenges, and shipping web &amp; backend
+        ☕ <b>Currently Mastering:</b> <code>Java</code>, <code>DSA</code>, <code>Backend Architecture</code>, and
+        <code>AI / ML</code><br /><br />
+        💻 <b>What I Do:</b> Exploring code, solving algorithmic challenges, and shipping web, backend &amp; ML
         projects<br /><br />
         🚀 <b>Engineering Mindset:</b> Learning by <i>building, breaking, debugging, and rebuilding</i> from first
         principles<br /><br />
         🔁 <b>Daily Loop:</b> <kbd>Learn</kbd> → <kbd>Build</kbd> → <kbd>Debug</kbd> → <kbd>Repeat</kbd><br /><br />
-        🤝 <b>Open To:</b> Open-source backend tools, Java/Node.js APIs, and hackathon builds
+        🤝 <b>Open To:</b> Open-source backend tools, Java/Node.js APIs, AI/ML experiments, and hackathon builds
       </p>
     </td>
     <td width="38%" align="center" valign="middle">
@@ -111,15 +112,21 @@ boolean openToCollab = true;
 <div align="center">
   <table>
     <tr>
-      <td align="center" width="33%" valign="top">
+      <td align="center" width="50%" valign="top">
         <h3>☕ Java &amp; DSA</h3>
         <sub>Strengthening core problem-solving, OOP design, and algorithmic efficiency.</sub>
       </td>
-      <td align="center" width="33%" valign="top">
+      <td align="center" width="50%" valign="top">
         <h3>⚙️ Backend &amp; APIs</h3>
         <sub>Building scalable REST services with Node.js, Express, MySQL &amp; MongoDB.</sub>
       </td>
-      <td align="center" width="33%" valign="top">
+    </tr>
+    <tr>
+      <td align="center" width="50%" valign="top">
+        <h3>🤖 AI &amp; Machine Learning</h3>
+        <sub>Learning Python, data foundations, ML models &amp; intelligent systems.</sub>
+      </td>
+      <td align="center" width="50%" valign="top">
         <h3>🔐 Cloud &amp; Security</h3>
         <sub>Exploring Microsoft Azure fundamentals, auth flows, and resilient systems.</sub>
       </td>
@@ -155,15 +162,15 @@ boolean openToCollab = true;
     <tr>
       <td align="center" width="33%" valign="top">
         <h3>💻 Languages</h3>
-        <img src="https://skillicons.dev/icons?i=java,cpp,js&theme=dark" alt="Java, C++, JavaScript" />
+        <img src="https://skillicons.dev/icons?i=java,cpp,js,py&theme=dark" alt="Java, C++, JavaScript, Python" />
         <br />
-        <sub>Java • C++ • JavaScript</sub>
+        <sub>Java • C++ • JavaScript • Python</sub>
       </td>
       <td align="center" width="33%" valign="top">
-        <h3>🌐 Frontend</h3>
-        <img src="https://skillicons.dev/icons?i=html,css,react&theme=dark" alt="HTML5, CSS3, React" />
+        <h3>🤖 AI / ML (Learning)</h3>
+        <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn&theme=dark" alt="Python, PyTorch, TensorFlow, Scikit-Learn" />
         <br />
-        <sub>HTML5 • CSS3 • React</sub>
+        <sub>Python • PyTorch • TensorFlow • Scikit-Learn</sub>
       </td>
       <td align="center" width="33%" valign="top">
         <h3>⚙️ Backend</h3>
@@ -174,10 +181,10 @@ boolean openToCollab = true;
     </tr>
     <tr>
       <td align="center" width="33%" valign="top">
-        <h3>🔐 Cloud &amp; Security</h3>
-        <img src="https://skillicons.dev/icons?i=azure&theme=dark" alt="Microsoft Azure" />
+        <h3>🌐 Frontend</h3>
+        <img src="https://skillicons.dev/icons?i=html,css,react&theme=dark" alt="HTML5, CSS3, React" />
         <br />
-        <sub>Microsoft Azure</sub>
+        <sub>HTML5 • CSS3 • React</sub>
       </td>
       <td align="center" width="33%" valign="top">
         <h3>🗄️ Databases</h3>
@@ -186,6 +193,14 @@ boolean openToCollab = true;
         <sub>MySQL • MongoDB</sub>
       </td>
       <td align="center" width="33%" valign="top">
+        <h3>🔐 Cloud &amp; Security</h3>
+        <img src="https://skillicons.dev/icons?i=azure&theme=dark" alt="Microsoft Azure" />
+        <br />
+        <sub>Microsoft Azure</sub>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" colspan="3" valign="top">
         <h3>🛠️ Tools &amp; IDEs</h3>
         <img src="https://skillicons.dev/icons?i=vscode,idea,git,github,npm&theme=dark"
           alt="VS Code, IntelliJ, Git, GitHub, npm" />
