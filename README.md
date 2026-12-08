@@ -247,73 +247,19 @@ public class Nidhex {
 
 <br />
 
-<!-- ==================== INTERACTIVE MINI-ARCADE ==================== -->
-<h2 align="left">🕹️ Spider-Verse Mini-Arcade <sub><i>(Click to Play!)</i></sub></h2>
-
+<!-- ==================== AESTHETIC SHOWCASE ==================== -->
 <div align="center">
-  <p><sub><b>Mission 1: Find the Hidden Spider-Man</b> — Click any web tile to uncover what's hiding behind it 🕸️</sub></p>
-
-  <table>
-    <tr>
-      <td align="center" width="33%">
-        <details><summary><b>[ 🕸️ Tile 1 ]</b></summary><br />🐛 <i>Wild NullPointerException!</i></details>
-      </td>
-      <td align="center" width="33%">
-        <details><summary><b>[ 🕸️ Tile 2 ]</b></summary><br />☕ <i>Fresh Coffee (+20 Focus)</i></details>
-      </td>
-      <td align="center" width="33%">
-        <details><summary><b>[ 🕸️ Tile 3 ]</b></summary><br />🐳 <i>Docker Container Sleeping...</i></details>
-      </td>
-    </tr>
-    <tr>
-      <td align="center" width="33%">
-        <details><summary><b>[ 🕸️ Tile 4 ]</b></summary><br />🔥 <i>Merge Conflict!</i></details>
-      </td>
-      <td align="center" width="33%">
-        <details><summary><b>[ 🕸️ Tile 5 ]</b></summary><br />🕷️ <b>YOU FOUND SPIDEY!</b><br /><sub><i>+1000 Aura 🏆</i></sub></details>
-      </td>
-      <td align="center" width="33%">
-        <details><summary><b>[ 🕸️ Tile 6 ]</b></summary><br />🤖 <i>AI Model Overfitting!</i></details>
-      </td>
-    </tr>
-  </table>
-</div>
-
-<br />
-
-<details>
-  <summary><b>🎮 Mission 2: Save Prod Before 3 AM! (Interactive Boss Fight — Click to Start)</b></summary>
+  <h2>✨ A Leap of Faith</h2>
   <br />
-  <blockquote>
-    <b>🚨 ALERT:</b> Your Spring Boot API just threw a <code>500 Internal Server Error</code> right before demo day. What's your move?
-  </blockquote>
-
-  <details>
-    <summary><b>1️⃣ ☕ Grab coffee &amp; inspect the logs</b></summary>
-    <blockquote>
-      <i>Smart move!</i> You spot a missing null check in <code>AuthService.java</code>. Next step?
-      <br /><br />
-      <details>
-        <summary><b>✅ Fix it, run tests &amp; open a clean PR</b></summary>
-        <blockquote>🏆 <b>VICTORY!</b> Build passed, 0 bugs, prod is saved. You earned <b>+500 XP</b> and can finally sleep! 🕸️✨</blockquote>
-      </details>
-      <details>
-        <summary><b>⚡ Force-push straight to <code>main</code> without testing</b></summary>
-        <blockquote>💥 <b>OOPS!</b> Prod caught fire at 3:02 AM. Rollback and try again! 😅</blockquote>
-      </details>
-    </blockquote>
-  </details>
-
-  <details>
-    <summary><b>2️⃣ 🐳 Restart the Docker container &amp; pray</b></summary>
-    <blockquote>😅 It worked for 12 seconds... and crashed again. Try inspecting the logs!</blockquote>
-  </details>
-
-  <details>
-    <summary><b>3️⃣ 🤖 Ask AI to rewrite the entire backend</b></summary>
-    <blockquote>😂 Now you have 47 new dependencies and 3 new bugs. Back to option 1!</blockquote>
-  </details>
-</details>
+  <img
+    src="https://media1.tenor.com/m/HdugRtVMHkMAAAAC/miles-morales.gif"
+    width="480"
+    alt="Spider-Verse Aesthetic" />
+  <br /><br />
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&style=italic&weight=500&size=24&duration=3200&pause=2400&color=E2E8F0&center=true&vCenter=true&repeat=true&width=760&height=48&lines=That's+all+it+is%2C+Miles.+A+leap+of+faith.;Great+power+comes+with+clean+architecture."
+    alt="Aesthetic Quote" />
+</div>
 
 <br />
 
