@@ -247,12 +247,31 @@ public class Nidhex {
 
 <br />
 
-<!-- ==================== DEVELOPER THOUGHTS ==================== -->
-<h2 align="left">💭 Developer Thoughts</h2>
+<!-- ==================== CODING RHYTHM & QUEST LOG ==================== -->
+<h2 align="left">🕸️ Coding Rhythm &amp; Live Quest Log</h2>
 
-> *"Talk is cheap. Show me the code."* — **Linus Torvalds**
->
-> *"Learn → Build → Debug → Repeat."* — **Nidhish Vaishnav (`@Nidhex`)**
+<div align="center">
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Nidhex&theme=dracula"
+    width="95%"
+    alt="Nidhex Contribution Timeline" />
+
+  <br /><br />
+
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Nidhex&theme=dracula&utcOffset=5.5"
+    alt="Nidhex Productive Coding Hours (IST)" />
+</div>
+
+<br />
+
+```diff
+@@ 🕷️ NIDHEX // LIVE QUEST LOG @@
++ [ACTIVE]   Java, DSA & Spring Boot Backend Engineering
++ [ACTIVE]   Python & AI / ML Foundations
++ [SHIPPING] Full-Stack Apps with React, Node.js, Redis & Docker
+- [ALERT]    "Just one more bug fix" -> 3 hours later 🕸️
+```
 
 <br />
 
