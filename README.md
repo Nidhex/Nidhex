@@ -67,13 +67,12 @@
 
 ```java
 public class Nidhex {
-    String name              = "Nidhish Vaishnav";
-    String degree            = "B.Tech CSE '29";
-    String[] focus           = {"Java", "Data Structures & Algorithms", "Backend Development", "AI / ML"};
-    String[] stack           = {"Python", "C++", "JavaScript", "Node.js", "Express", "React", "MySQL", "MongoDB", "Azure"};
-    String currentlyLearning = "Machine Learning & Intelligent Systems";
-    String mindset           = "Build -> Break -> Debug -> Rebuild";
-    boolean openToCollab     = true;
+    String name          = "Nidhish Vaishnav";
+    String degree        = "B.Tech CSE '29";
+    String[] focus       = {"Java", "Data Structures & Algorithms", "Backend Development", "AI / ML"};
+    String[] stack       = {"Python", "C++", "JavaScript", "Node.js", "Express", "React", "MySQL", "MongoDB", "Azure"};
+    String mindset       = "Build -> Break -> Debug -> Rebuild";
+    boolean openToCollab = true;
 }
 ```
 
@@ -123,8 +122,8 @@ public class Nidhex {
     </tr>
     <tr>
       <td align="center" width="50%" valign="top">
-        <h3>🤖 AI &amp; Machine Learning</h3>
-        <sub>Learning Python, data foundations, ML models &amp; intelligent systems.</sub>
+        <h3>🤖 AI / ML</h3>
+        <sub>Exploring Python &amp; foundational machine learning concepts.</sub>
       </td>
       <td align="center" width="50%" valign="top">
         <h3>🔐 Cloud &amp; Security</h3>
@@ -167,10 +166,10 @@ public class Nidhex {
         <sub>Java • C++ • JavaScript • Python</sub>
       </td>
       <td align="center" width="33%" valign="top">
-        <h3>🤖 AI / ML (Learning)</h3>
-        <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn&theme=dark" alt="Python, PyTorch, TensorFlow, Scikit-Learn" />
+        <h3>🌐 Frontend</h3>
+        <img src="https://skillicons.dev/icons?i=html,css,react&theme=dark" alt="HTML5, CSS3, React" />
         <br />
-        <sub>Python • PyTorch • TensorFlow • Scikit-Learn</sub>
+        <sub>HTML5 • CSS3 • React</sub>
       </td>
       <td align="center" width="33%" valign="top">
         <h3>⚙️ Backend</h3>
@@ -181,10 +180,10 @@ public class Nidhex {
     </tr>
     <tr>
       <td align="center" width="33%" valign="top">
-        <h3>🌐 Frontend</h3>
-        <img src="https://skillicons.dev/icons?i=html,css,react&theme=dark" alt="HTML5, CSS3, React" />
+        <h3>🔐 Cloud &amp; Security</h3>
+        <img src="https://skillicons.dev/icons?i=azure&theme=dark" alt="Microsoft Azure" />
         <br />
-        <sub>HTML5 • CSS3 • React</sub>
+        <sub>Microsoft Azure</sub>
       </td>
       <td align="center" width="33%" valign="top">
         <h3>🗄️ Databases</h3>
@@ -193,14 +192,6 @@ public class Nidhex {
         <sub>MySQL • MongoDB</sub>
       </td>
       <td align="center" width="33%" valign="top">
-        <h3>🔐 Cloud &amp; Security</h3>
-        <img src="https://skillicons.dev/icons?i=azure&theme=dark" alt="Microsoft Azure" />
-        <br />
-        <sub>Microsoft Azure</sub>
-      </td>
-    </tr>
-    <tr>
-      <td align="center" colspan="3" valign="top">
         <h3>🛠️ Tools &amp; IDEs</h3>
         <img src="https://skillicons.dev/icons?i=vscode,idea,git,github,npm&theme=dark"
           alt="VS Code, IntelliJ, Git, GitHub, npm" />
