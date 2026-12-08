@@ -70,7 +70,7 @@ public class Nidhex {
     String name          = "Nidhish Vaishnav";
     String degree        = "B.Tech CSE '29";
     String[] focus       = {"Java", "Data Structures & Algorithms", "Backend Development", "AI / ML"};
-    String[] stack       = {"Python", "C++", "JavaScript", "Node.js", "Express", "React", "MySQL", "MongoDB", "Azure"};
+    String[] stack       = {"Python", "C++", "JavaScript", "Spring Boot", "Node.js", "Express", "React", "MySQL", "MongoDB", "Azure"};
     String mindset       = "Build -> Break -> Debug -> Rebuild";
     boolean openToCollab = true;
 }
@@ -117,7 +117,7 @@ public class Nidhex {
       </td>
       <td align="center" width="50%" valign="top">
         <h3>⚙️ Backend &amp; APIs</h3>
-        <sub>Building scalable REST services with Node.js, Express, MySQL &amp; MongoDB.</sub>
+        <sub>Building scalable REST services with Spring Boot, Node.js, Express &amp; databases.</sub>
       </td>
     </tr>
     <tr>
@@ -173,9 +173,9 @@ public class Nidhex {
       </td>
       <td align="center" width="33%" valign="top">
         <h3>⚙️ Backend</h3>
-        <img src="https://skillicons.dev/icons?i=nodejs,express,postman&theme=dark" alt="Node.js, Express, Postman" />
+        <img src="https://skillicons.dev/icons?i=nodejs,express,spring,postman&theme=dark" alt="Node.js, Express, Spring Boot, Postman" />
         <br />
-        <sub>Node.js • Express.js • Postman</sub>
+        <sub>Node.js • Express.js • Spring Boot • Postman</sub>
       </td>
     </tr>
     <tr>
