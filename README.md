@@ -247,31 +247,73 @@ public class Nidhex {
 
 <br />
 
-<!-- ==================== CODING RHYTHM & QUEST LOG ==================== -->
-<h2 align="left">🕸️ Coding Rhythm &amp; Live Quest Log</h2>
+<!-- ==================== INTERACTIVE MINI-ARCADE ==================== -->
+<h2 align="left">🕹️ Spider-Verse Mini-Arcade <sub><i>(Click to Play!)</i></sub></h2>
 
 <div align="center">
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Nidhex&theme=dracula"
-    width="95%"
-    alt="Nidhex Contribution Timeline" />
+  <p><sub><b>Mission 1: Find the Hidden Spider-Man</b> — Click any web tile to uncover what's hiding behind it 🕸️</sub></p>
 
-  <br /><br />
-
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Nidhex&theme=dracula&utcOffset=5.5"
-    alt="Nidhex Productive Coding Hours (IST)" />
+  <table>
+    <tr>
+      <td align="center" width="33%">
+        <details><summary><b>[ 🕸️ Tile 1 ]</b></summary><br />🐛 <i>Wild NullPointerException!</i></details>
+      </td>
+      <td align="center" width="33%">
+        <details><summary><b>[ 🕸️ Tile 2 ]</b></summary><br />☕ <i>Fresh Coffee (+20 Focus)</i></details>
+      </td>
+      <td align="center" width="33%">
+        <details><summary><b>[ 🕸️ Tile 3 ]</b></summary><br />🐳 <i>Docker Container Sleeping...</i></details>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" width="33%">
+        <details><summary><b>[ 🕸️ Tile 4 ]</b></summary><br />🔥 <i>Merge Conflict!</i></details>
+      </td>
+      <td align="center" width="33%">
+        <details><summary><b>[ 🕸️ Tile 5 ]</b></summary><br />🕷️ <b>YOU FOUND SPIDEY!</b><br /><sub><i>+1000 Aura 🏆</i></sub></details>
+      </td>
+      <td align="center" width="33%">
+        <details><summary><b>[ 🕸️ Tile 6 ]</b></summary><br />🤖 <i>AI Model Overfitting!</i></details>
+      </td>
+    </tr>
+  </table>
 </div>
 
 <br />
 
-```diff
-@@ 🕷️ NIDHEX // LIVE QUEST LOG @@
-+ [ACTIVE]   Java, DSA & Spring Boot Backend Engineering
-+ [ACTIVE]   Python & AI / ML Foundations
-+ [SHIPPING] Full-Stack Apps with React, Node.js, Redis & Docker
-- [ALERT]    "Just one more bug fix" -> 3 hours later 🕸️
-```
+<details>
+  <summary><b>🎮 Mission 2: Save Prod Before 3 AM! (Interactive Boss Fight — Click to Start)</b></summary>
+  <br />
+  <blockquote>
+    <b>🚨 ALERT:</b> Your Spring Boot API just threw a <code>500 Internal Server Error</code> right before demo day. What's your move?
+  </blockquote>
+
+  <details>
+    <summary><b>1️⃣ ☕ Grab coffee &amp; inspect the logs</b></summary>
+    <blockquote>
+      <i>Smart move!</i> You spot a missing null check in <code>AuthService.java</code>. Next step?
+      <br /><br />
+      <details>
+        <summary><b>✅ Fix it, run tests &amp; open a clean PR</b></summary>
+        <blockquote>🏆 <b>VICTORY!</b> Build passed, 0 bugs, prod is saved. You earned <b>+500 XP</b> and can finally sleep! 🕸️✨</blockquote>
+      </details>
+      <details>
+        <summary><b>⚡ Force-push straight to <code>main</code> without testing</b></summary>
+        <blockquote>💥 <b>OOPS!</b> Prod caught fire at 3:02 AM. Rollback and try again! 😅</blockquote>
+      </details>
+    </blockquote>
+  </details>
+
+  <details>
+    <summary><b>2️⃣ 🐳 Restart the Docker container &amp; pray</b></summary>
+    <blockquote>😅 It worked for 12 seconds... and crashed again. Try inspecting the logs!</blockquote>
+  </details>
+
+  <details>
+    <summary><b>3️⃣ 🤖 Ask AI to rewrite the entire backend</b></summary>
+    <blockquote>😂 Now you have 47 new dependencies and 3 new bugs. Back to option 1!</blockquote>
+  </details>
+</details>
 
 <br />
 
